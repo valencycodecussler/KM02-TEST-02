@@ -1,3 +1,4 @@
-{"id":1,"name":"James","email":"james@email.com","age":34,"role":"admin"}
-{"id":2,"name":"Jim","email":"jim@email.com","age":25,"role":"user"}
+[{"id":1,"name":"James","email":"james@email.com","age":34,"role":"admin"},
+{"id":2,"name":"Jim","email":"jim@email.com","age":25,"role":"user"},
 {"id":1,"name":"wayne","email":"wayne@email.com","age":22,"role":"user"}
+]
